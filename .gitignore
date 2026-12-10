@@ -1,0 +1,7 @@
+PRIVATE_ADMIN/admin/.env
+PRIVATE_ADMIN/admin/*.sqlite3
+PRIVATE_ADMIN/admin/__pycache__/
+__pycache__/
+*.pyc
+.venv/
+venv/
